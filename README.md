@@ -100,3 +100,6 @@ demo/cases.json    the world and the eight cases
 run_demo.py        runs the cases and self-checks the verdicts
 tests/             13 unit tests
 ```
+## License
+
+MIT. See [LICENSE](LICENSE).
